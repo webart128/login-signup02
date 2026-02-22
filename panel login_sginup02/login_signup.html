@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود/ثبت نام</title>
+    <link rel="stylesheet" href="./assets/css/style_login_signup.css">
+    <link rel="icon" type="image/png" href="assets/images/WebArt1.png">
+</head>
+<body class="account-page">
+
+    <!-- ===== Fullscreen Background ===== -->
+    <div class="bg-container"></div>
+  
+    <!-- ===== Centered Card ===== -->
+    <div class="auth-card">
+  
+      <!-- فرم شماره موبایل -->
+      <form class="step step-phone active">
+        <div class="input-group">
+          <input 
+            type="tel"
+            id="phone"
+            inputmode="numeric"
+            autocomplete="tel"
+            maxlength="11"
+            placeholder=" "
+            required
+          />
+          <label for="phone">شماره موبایل</label>
+          <span class="input-hint">مثال: 09123456789</span>
+        </div>
+        <button type="submit" class="btn-auth" disabled>ارسال کد تایید</button>
+      </form>
+  
+      <!-- فرم کد تایید OTP -->
+      <form class="step step-code">
+        <div class="otp-group">
+          <input maxlength="1" type="text">
+          <input maxlength="1" type="text">
+          <input maxlength="1" type="text">
+          <input maxlength="1" type="text">
+          <input maxlength="1" type="text">
+          <input maxlength="1" type="text">
+        </div>
+        <div class="otp-timer">
+            <span id="timer">01:00</span> | <button type="button" id="resend" disabled>ارسال دوباره کد</button>
+          </div>          
+        <button type="submit" class="btn-auth" disabled>تایید و ورود</button>
+      </form>
+  
+      <!-- مرحله موفقیت -->
+      <div class="step step-success">
+        <h2>ورود موفقیت‌آمیز بود ✅</h2>
+        <p>به پنل خود خوش آمدید!</p>
+      </div>
+  
+    </div>
+  
+    <script src="./assets/js/script_login_signup.js"></script>
+  </body>
+  
+</html>
